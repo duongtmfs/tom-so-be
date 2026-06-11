@@ -37,7 +37,7 @@ function generateMatrix() {
 export function initSocket(server) {
   const io = new Server(server, {
     cors: {
-      origin: ['http://localhost:4200'],
+      origin: ['http://localhost:4200', 'https://tom-so-be.onrender.com'],
       methods: ['GET', 'POST']
     }
   });

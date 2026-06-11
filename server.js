@@ -14,7 +14,7 @@ const server = http.createServer(app);
 initSocket(server);
 
 app.use(cors({
-  origin: ['http://localhost:4200'],
+  origin: ['http://localhost:4200', 'https://tom-so-be.onrender.com'],
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   allowedHeaders: ['Content-Type', 'Authorization']
 }));
