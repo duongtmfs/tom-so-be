@@ -3,6 +3,7 @@ import cors from 'cors';
 import morgan from 'morgan';
 import http from 'http';
 import { initSocket } from './socket.js';
+import { allowedOrigins } from './cors.js';
 import gamesRouter from './routes/games.js';
 import leaderboardRouter from './routes/leaderboard.js';
 import profileRouter from './routes/profile.js';
@@ -12,11 +13,6 @@ const PORT = process.env.PORT || 3000;
 
 const server = http.createServer(app);
 initSocket(server);
-
-const allowedOrigins = [
-  'http://localhost:4200',
-  process.env.FRONTEND_URL
-].filter(Boolean);
 
 app.use(cors({
   origin: allowedOrigins,

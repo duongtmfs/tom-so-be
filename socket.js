@@ -1,4 +1,5 @@
 import { Server } from 'socket.io';
+import { allowedOrigins } from './cors.js';
 
 const rooms = {};
 
@@ -35,11 +36,6 @@ function generateMatrix() {
 }
 
 export function initSocket(server) {
-  const allowedOrigins = [
-    'http://localhost:4200',
-    process.env.FRONTEND_URL
-  ].filter(Boolean);
-
   const io = new Server(server, {
     cors: {
       origin: allowedOrigins,
