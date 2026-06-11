@@ -198,23 +198,27 @@ export function initSocket(server) {
       }
     });
 
-    // Sync Room State
-    socket.on('syncRoom', ({ roomId, playerName }) => {
+    // Sync Room State — role comes from client (host/guest), not gamerTag matching
+    socket.on('syncRoom', ({ roomId, playerName, role }) => {
       const room = rooms[roomId];
-      if (room) {
-        socket.join(roomId);
-        currentRoomId = roomId;
-        
-        if (room.host.name === playerName) {
-          room.host.socketId = socket.id;
-          playerType = 'host';
-        } else if (room.guest && room.guest.name === playerName) {
-          room.guest.socketId = socket.id;
-          playerType = 'guest';
-        }
-        
-        socket.emit('roomSynced', publicRoom(room));
+      if (!room) return;
+
+      socket.join(roomId);
+      currentRoomId = roomId;
+
+      if (role === 'guest' && room.guest) {
+        room.guest.socketId = socket.id;
+        playerType = 'guest';
+      } else if (role === 'host') {
+        room.host.socketId = socket.id;
+        playerType = 'host';
+      } else if (room.guest?.socketId === socket.id) {
+        playerType = 'guest';
+      } else if (room.host.socketId === socket.id) {
+        playerType = 'host';
       }
+
+      socket.emit('roomSynced', publicRoom(room));
     });
 
     // Leave Room
