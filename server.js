@@ -13,8 +13,13 @@ const PORT = process.env.PORT || 3000;
 const server = http.createServer(app);
 initSocket(server);
 
+const allowedOrigins = [
+  'http://localhost:4200',
+  process.env.FRONTEND_URL
+].filter(Boolean);
+
 app.use(cors({
-  origin: ['http://localhost:4200', 'https://tom-so-be.onrender.com'],
+  origin: allowedOrigins,
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   allowedHeaders: ['Content-Type', 'Authorization']
 }));

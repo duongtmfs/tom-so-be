@@ -35,9 +35,14 @@ function generateMatrix() {
 }
 
 export function initSocket(server) {
+  const allowedOrigins = [
+    'http://localhost:4200',
+    process.env.FRONTEND_URL
+  ].filter(Boolean);
+
   const io = new Server(server, {
     cors: {
-      origin: ['http://localhost:4200', 'https://tom-so-be.onrender.com'],
+      origin: allowedOrigins,
       methods: ['GET', 'POST']
     }
   });
