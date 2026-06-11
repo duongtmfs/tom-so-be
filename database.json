@@ -1,0 +1,117 @@
+{
+  "games": [
+    {
+      "id": "space-dodge",
+      "title": "Neon Space Dodge",
+      "genre": "Retro Arcade",
+      "description": "Navigate your neon spaceship through a dangerous field of falling asteroids. Dodge, survive, and compete for the highest score!",
+      "rating": 4.8,
+      "playCount": 1240,
+      "activePlayers": 14,
+      "color": "#e0aaff",
+      "gradient": "linear-gradient(135deg, #7b2cbf, #5a189a)"
+    },
+    {
+      "id": "cyber-run",
+      "title": "Cyber Run 2099",
+      "genre": "Endless Runner",
+      "description": "An endless hack-and-run platformer in a cyberpunk metropolis. Dodge drones, slide under barriers, and collect data packets.",
+      "rating": 4.5,
+      "playCount": 842,
+      "activePlayers": 5,
+      "color": "#00f0ff",
+      "gradient": "linear-gradient(135deg, #00b4d8, #0077b6)"
+    },
+    {
+      "id": "fantasy-quest",
+      "title": "Eldoria Chronicles",
+      "genre": "Action RPG",
+      "description": "A retro 2D pixel-art fantasy RPG. Complete quests, defeat monsters, and collect epic loot in the kingdom of Eldoria.",
+      "rating": 4.9,
+      "playCount": 2105,
+      "activePlayers": 28,
+      "color": "#39ff14",
+      "gradient": "linear-gradient(135deg, #38b000, #007200)"
+    },
+    {
+      "id": "neon-rider",
+      "title": "Neon Rider",
+      "genre": "Racing",
+      "description": "Synthwave music, glowing grids, and fast bikes. Race against the clock and execute stunts to build your speed multiplier.",
+      "rating": 4.2,
+      "playCount": 512,
+      "activePlayers": 2,
+      "color": "#ff007f",
+      "gradient": "linear-gradient(135deg, #ff007f, #7a003c)"
+    }
+  ],
+  "leaderboard": [
+    {
+      "name": "ViperX",
+      "score": 2500,
+      "gameId": "space-dodge",
+      "date": "2026-06-10T14:30:00Z"
+    },
+    {
+      "name": "GamerOne",
+      "score": 1850,
+      "gameId": "space-dodge",
+      "date": "2026-06-10T18:15:00Z"
+    },
+    {
+      "name": "PixelKnight",
+      "score": 1400,
+      "gameId": "space-dodge",
+      "date": "2026-06-11T01:10:00Z"
+    },
+    {
+      "name": "SynthWaver",
+      "score": 1250,
+      "gameId": "space-dodge",
+      "date": "2026-06-09T08:45:00Z"
+    },
+    {
+      "name": "ApexPredator",
+      "score": 950,
+      "gameId": "space-dodge",
+      "date": "2026-06-11T05:20:00Z"
+    }
+  ],
+  "profile": {
+    "gamerTag": "Duongtm",
+    "avatar": "avatar_cyber_ninja",
+    "level": 4,
+    "xp": 450,
+    "xpNextLevel": 1000,
+    "theme": "dark-neon",
+    "soundEnabled": true,
+    "notificationsEnabled": false
+  },
+  "lobbies": [
+    {
+      "id": "lobby-1",
+      "gameId": "cyber-run",
+      "name": "Downtown Hackers Only",
+      "creator": "ViperX",
+      "players": [
+        "ViperX",
+        "Glitch_01"
+      ],
+      "maxPlayers": 4,
+      "status": "waiting"
+    },
+    {
+      "id": "lobby-2",
+      "gameId": "fantasy-quest",
+      "name": "Eldorian Dungeon Raid",
+      "creator": "PixelKnight",
+      "players": [
+        "PixelKnight",
+        "MagePro",
+        "ElvenRanger"
+      ],
+      "maxPlayers": 4,
+      "status": "waiting"
+    }
+  ]
+}
